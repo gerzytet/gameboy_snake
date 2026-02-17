@@ -1,2 +1,2 @@
 REM Automatically generated from Makefile
-..\..\..\\bin\lcc -Wa-l -Wl-m -Wl-j  -o galaxy.gb galaxy.c
+..\gbdk\bin\lcc -Wa-l -Wl-m -Wl-j -Wm-yC  -o snek.gb snek.c asmfunctions.s
